@@ -1,0 +1,27 @@
+#logo{
+    
+}
+
+li a{
+  
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  padding: 50px;
+}
+
+ul{
+  display: flex; /tiva a propriedade de alinhamento/
+  flex-direction: row; /coloca os elementos na horizontal/
+}
+
+li{
+list-style: none; /remove os pontos das lista/
+}
+
+nav{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+}
