@@ -1,147 +1,77 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Travel</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
 </head>
 <body>
-
-    <!-- HERO SECTION -->
-    <header class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1>Your world of joy</h1>
-
-            <div class="search-box">
-                <input type="text" placeholder="Where to?">
-                <input type="date">
-                <input type="number" placeholder="Guests">
-                <button>Search</button>
+    <header>
+        <img src="./assents/Link → logo-1.svg.png" alt="">
+        <input type="search" placeholder="Search destinations or activities" aria-label="Search destinations or activities" />
+        <nav>
+            <ul>
+                <div class="home">
+                <li>
+                    <a href="Destinations">Destinations</a>
+                </li>
+                <li>
+                    <a href="Activities">Activities</a>
+                </li>
+                <li>
+                    <a href="usd">usd</a>
+                </li>
+                <li>
+                    <a href="Sign up">Sign up</a>
+                </li>
             </div>
-        </div>
+            <div>
+                <button class="botao">Log in</button>
+            </ul>
+        </nav>
     </header>
-
-    <!-- WHY CHOOSE US -->
-    <section class="why">
-        <h2>Why choose Tourz</h2>
-        <div class="why-grid">
-            <div class="why-item">
-                <h4>Ultimate flexibility</h4>
-                <p>You’re in control, with free cancellation and payment options.</p>
+    <main>
+        <section class="banner">
+            <div class="banner-texto">
+              <h1 class="texto">Your world of joy</h1>
+              <p>From local escapes to far-flung adventures, find what makes you happy anytime, anywhere</p>
+            
+              <div>
+        <div class="form-busca">
+            <div class="campo">
+        <div class="icone"></div>
+                <div class="texto-campo">
+            <h3>Where</h3>
+            <p>Search destinations</p>
+        </div>
             </div>
-            <div class="why-item">
-                <h4>Memorable experiences</h4>
-                <p>Browse and book tours and activities so incredible.</p>
+            <div class="form-busca">
+            <div class="campo">
+        <div class="icone"></div>
+                <div class="texto-campo">
+            <h3>Where</h3>
+            <p>February 05 ~ March 14</p>
+        </div>
             </div>
-            <div class="why-item">
-                <h4>Quality at our core</h4>
-                <p>High quality standards. Millions of reviews.</p>
+            
             </div>
-            <div class="why-item">
-                <h4>Award‑winning support</h4>
-                <p>New price? Refund the difference!</p>
+            <div class="form-busca">
+            <div class="campo">
+        <div class="icone"></div>
+                <div class="texto-campo">
+            <h3>Where</h3>
+            <p>All tour</p>
+        </div>
             </div>
-        </div>
-    </section>
-
-    <!-- TRENDING DESTINATIONS -->
-    <section class="trending">
-        <h2>Trending destinations</h2>
-        <div class="circle-list">
-            <div class="circle-item"><img src="img1.jpg"><p>Paris</p></div>
-            <div class="circle-item"><img src="img2.jpg"><p>Bali</p></div>
-            <div class="circle-item"><img src="img3.jpg"><p>Tokyo</p></div>
-            <div class="circle-item"><img src="img4.jpg"><p>New York</p></div>
-            <div class="circle-item"><img src="img5.jpg"><p>Dubai</p></div>
-            <div class="circle-item"><img src="img6.jpg"><p>Roma</p></div>
-        </div>
-    </section>
-
-    <!-- POPULAR TOURS -->
-    <section class="popular">
-        <h2>Find Popular Tours</h2>
-        <div class="card-grid">
-            <div class="card"><img src="tour1.jpg"><h4>Desert Safari</h4><p>4.9 ★</p></div>
-            <div class="card"><img src="tour2.jpg"><h4>Beach Experience</h4><p>4.7 ★</p></div>
-            <div class="card"><img src="tour3.jpg"><h4>Canyon Walk</h4><p>4.8 ★</p></div>
-            <div class="card"><img src="tour4.jpg"><h4>Island Tour</h4><p>4.6 ★</p></div>
-        </div>
-    </section>
-
-    <!-- DISCOUNT BANNER -->
-    <section class="discount">
-        <div class="discount-box">
-            <h2>Grab up to <span>35% off</span> on your favorite destination</h2>
-            <button>Book Now</button>
-        </div>
-        <img src="balloons.jpg" class="discount-img">
-    </section>
-
-    <!-- POPULAR THINGS TO DO -->
-    <section class="todo">
-        <h2>Popular things to do</h2>
-        <div class="todo-grid">
-            <div><img src="t1.jpg"><p>City Tour</p></div>
-            <div><img src="t2.jpg"><p>Museum Pass</p></div>
-            <div><img src="t3.jpg"><p>Boat Ride</p></div>
-            <div><img src="t4.jpg"><p>Adventure Tour</p></div>
-        </div>
-    </section>
-
-    <!-- CUSTOMER REVIEWS -->
-    <section class="reviews">
-        <h2>Customer Reviews</h2>
-        <div class="review-box">
-            <p>“Had an amazing experience! 10/10, highly recommend.”</p>
-            <h4>Maria Silva</h4>
-        </div>
-    </section>
-
-    <!-- APP PROMO -->
-    <section class="app">
-        <div class="app-text">
-            <h2>Get 5% off your 1st app booking</h2>
-            <button>Download App</button>
-        </div>
-        <img src="phones.png" class="app-img">
-    </section>
-
-    <!-- ARTICLES -->
-    <section class="articles">
-        <h2>Travel Articles</h2>
-        <div class="article-grid">
-            <div class="article"><img src="a1.jpg"><h4>The perfect family trip</h4></div>
-            <div class="article"><img src="a2.jpg"><h4>Best beaches of 2024</h4></div>
-            <div class="article"><img src="a3.jpg"><h4>10 places you must see</h4></div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="footer-columns">
-            <div>
-                <h4>Center</h4>
-                <p>About Us</p>
-                <p>Help Center</p>
-                <p>Contact</p>
+            <button class="botao">Search</button>
             </div>
-            <div>
-                <h4>Company</h4>
-                <p>Careers</p>
-                <p>Partners</p>
-                <p>Press</p>
             </div>
-            <div>
-                <h4>Support</h4>
-                <p>FAQ</p>
-                <p>Live Chat</p>
-                <p>Report Issue</p>
-            </div>
-        </div>
-        <p class="copy">© 2024 Tourz. All rights reserved.</p>
-    </footer>
+            
+       
+         
+       
 
+    </main>
 </body>
 </html>
