@@ -222,5 +222,14 @@
   height: 400px;
 display: flex;
 justify-content: space-evenly;
+gap: 15px;
 
+}
+
+.catalogo02{
+  width: 400px;
+  height: 400px;
+display: flex;
+justify-content: space-evenly;
+gap: 15px;
 }
